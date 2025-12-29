@@ -1,0 +1,86 @@
+# Proxmox SDN Security Lab - .gitignore
+
+# Backup files
+*.backup
+*.bak
+*.old
+*~
+
+# Log files
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+tmp/
+temp/
+
+# ISO files (too large for git)
+*.iso
+*.img
+
+# Private/sensitive data
+secrets/
+private/
+credentials.txt
+passwords.txt
+*-private.sh
+
+# IDE/Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS files
+Thumbs.db
+Desktop.ini
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Testing
+test-results/
+coverage/
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+
+# Ansible
+*.retry
+
+# Local configuration
+local-config.sh
+.env
+.env.local
+
+# Generated documentation
+site/
+
+# Archives
+*.zip
+*.tar.gz
+*.tgz
+*.rar
+*.7z
